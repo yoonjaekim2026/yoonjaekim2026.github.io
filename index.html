@@ -11,6 +11,7 @@
     :root {
       --bg: #ffffff;
       --text-primary: #111827;
+      --text-role: #374151;
       --text-secondary: #4b5563;
       --text-muted: #6b7280;
       --accent: #1e3a5f;
@@ -102,7 +103,7 @@
 
     .item {
       display: grid;
-      grid-template-columns: 180px 1fr;
+      grid-template-columns: 190px 1fr;
       gap: 20px;
       align-items: baseline;
     }
@@ -112,18 +113,27 @@
       font-weight: 500;
       color: var(--text-muted);
       font-variant-numeric: tabular-nums;
+      white-space: nowrap;
     }
 
     .org {
       font-size: 1.02rem;
       font-weight: 600;
       color: var(--text-primary);
-      margin-bottom: 2px;
+      line-height: 1.45;
+    }
+
+    .org-sub {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-top: 1px;
     }
 
     .sub-detail {
-      font-size: 0.93rem;
-      color: var(--text-secondary);
+      font-size: 0.94rem;
+      font-weight: 500;
+      color: var(--text-role);
+      margin-top: 3px;
     }
 
     footer {
@@ -153,7 +163,7 @@
 <body>
   <main class="container">
     <header>
-      <h1>Yoon Jae Kim, Ph.D.</h1>
+      <h1>Yoon Jae Kim, PhD</h1>
       <div class="affiliation">
         <p class="role-title">Assistant Professor</p>
         <p>Department of Smart Factory, College of Engineering</p>
@@ -168,17 +178,17 @@
       <h2 id="education-heading">Education</h2>
       <div class="timeline">
         <div class="item">
-          <div class="period">2014. 3.~2018. 8.</div>
+          <div class="period">2014. 03.~2018. 08.</div>
           <div class="details">
-            <div class="org">Ph.D.: Seoul National University</div>
+            <div class="org">PhD, Seoul National University</div>
             <div class="sub-detail">Interdisciplinary Program in Bioengineering</div>
           </div>
         </div>
 
         <div class="item">
-          <div class="period">2010. 3.~2014. 2.</div>
+          <div class="period">2010. 03.~2014. 02.</div>
           <div class="details">
-            <div class="org">B.S.: Seoul National University</div>
+            <div class="org">BS, Seoul National University</div>
             <div class="sub-detail">Department of Mechanical and Aerospace Engineering</div>
           </div>
         </div>
@@ -189,31 +199,33 @@
       <h2 id="experience-heading">Professional Experience</h2>
       <div class="timeline">
         <div class="item">
-          <div class="period">2026. 9.~Present</div>
+          <div class="period">2026. 09.~Present</div>
           <div class="details">
-            <div class="org">Department of Smart Factory, College of Engineering, Gachon University</div>
+            <div class="org">Department of Smart Factory, Gachon University</div>
             <div class="sub-detail">Assistant Professor</div>
           </div>
         </div>
 
         <div class="item">
-          <div class="period">2026. 1.~2026. 8.</div>
+          <div class="period">2026. 01.~2026. 08.</div>
           <div class="details">
-            <div class="org">Biomedical Research Institute, Seoul National University Hospital</div>
+            <div class="org">Seoul National University Hospital</div>
+            <div class="org-sub">(Biomedical Research Institute)</div>
             <div class="sub-detail">Research Associate Professor</div>
           </div>
         </div>
 
         <div class="item">
-          <div class="period">2025. 2.~2025. 12.</div>
+          <div class="period">2025. 02.~2025. 12.</div>
           <div class="details">
-            <div class="org">Institute of Medical and Biological Engineering, Medical Research Center, Seoul National University</div>
+            <div class="org">Seoul National University</div>
+            <div class="org-sub">(Institute of Medical &amp; Biological Engineering)</div>
             <div class="sub-detail">Senior Researcher</div>
           </div>
         </div>
 
         <div class="item">
-          <div class="period">2020. 3.~2024. 5.</div>
+          <div class="period">2020. 03.~2024. 05.</div>
           <div class="details">
             <div class="org">Samsung Advanced Institute of Technology (SAIT)</div>
             <div class="sub-detail">Staff Researcher</div>
@@ -221,9 +233,10 @@
         </div>
 
         <div class="item">
-          <div class="period">2018. 11.~2020. 2.</div>
+          <div class="period">2018. 11.~2020. 02.</div>
           <div class="details">
-            <div class="org">Institute of Medical and Biological Engineering, Medical Research Center, Seoul National University</div>
+            <div class="org">Seoul National University</div>
+            <div class="org-sub">(Institute of Medical &amp; Biological Engineering)</div>
             <div class="sub-detail">Postdoctoral Researcher</div>
           </div>
         </div>
