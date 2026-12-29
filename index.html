@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yoon Jae Kim | Gachon University</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text-primary: #111827;
+      --text-secondary: #4b5563;
+      --text-muted: #6b7280;
+      --accent: #1e3a5f;
+      --border: #e5e7eb;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text-primary);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 72px 24px 96px;
+    }
+
+    header {
+      padding-bottom: 36px;
+      border-bottom: 2px solid var(--text-primary);
+      margin-bottom: 48px;
+    }
+
+    h1 {
+      font-size: 2.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      font-size: 1.05rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      margin-bottom: 6px;
+    }
+
+    .contact {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+    }
+
+    .contact a {
+      color: var(--accent);
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.15s ease;
+    }
+
+    .contact a:hover {
+      border-bottom-color: var(--accent);
+    }
+
+    section {
+      margin-bottom: 48px;
+    }
+
+    h2 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 24px;
+    }
+
+    .timeline {
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+
+    .item {
+      display: grid;
+      grid-template-columns: 180px 1fr;
+      gap: 20px;
+      align-items: baseline;
+    }
+
+    .period {
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .role {
+      font-size: 1.02rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 2px;
+    }
+
+    .institution {
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+    }
+
+    footer {
+      margin-top: 64px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        padding: 44px 20px 64px;
+      }
+
+      h1 {
+        font-size: 1.75rem;
+      }
+
+      .item {
+        grid-template-columns: 1fr;
+        gap: 4px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Yoon Jae Kim, Ph.D.</h1>
+      <p class="subtitle">Assistant Professor, College of Engineering, Gachon University</p>
+      <p class="contact">
+        Email: <a href="mailto:yoonjaekim@gachon.ac.kr">yoonjaekim@gachon.ac.kr</a>
+      </p>
+    </header>
+
+    <section aria-labelledby="experience-heading">
+      <h2 id="experience-heading">Professional Experience</h2>
+      <div class="timeline">
+        <div class="item">
+          <div class="period">Sep 2026 &ndash; Present</div>
+          <div class="details">
+            <div class="role">Assistant Professor</div>
+            <div class="institution">College of Engineering, Gachon University</div>
+          </div>
+        </div>
+
+        <div class="item">
+          <div class="period">Jan 2026 &ndash; Aug 2026</div>
+          <div class="details">
+            <div class="role">Research Associate Professor</div>
+            <div class="institution">Biomedical Research Institute, Seoul National University Hospital</div>
+          </div>
+        </div>
+
+        <div class="item">
+          <div class="period">Feb 2025 &ndash; Dec 2025</div>
+          <div class="details">
+            <div class="role">Senior Researcher</div>
+            <div class="institution">Institute of Medical and Biological Engineering, Medical Research Center, Seoul National University</div>
+          </div>
+        </div>
+
+        <div class="item">
+          <div class="period">Mar 2020 &ndash; May 2024</div>
+          <div class="details">
+            <div class="role">Staff Researcher</div>
+            <div class="institution">Samsung Advanced Institute of Technology (SAIT)</div>
+          </div>
+        </div>
+
+        <div class="item">
+          <div class="period">Nov 2018 &ndash; Feb 2020</div>
+          <div class="details">
+            <div class="role">Postdoctoral Researcher</div>
+            <div class="institution">Institute of Medical and Biological Engineering, Medical Research Center, Seoul National University</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="education-heading">
+      <h2 id="education-heading">Education</h2>
+      <div class="timeline">
+        <div class="item">
+          <div class="period">Mar 2014 &ndash; Aug 2018</div>
+          <div class="details">
+            <div class="role">Ph.D. in Bioengineering</div>
+            <div class="institution">Interdisciplinary Program in Bioengineering, Seoul National University</div>
+          </div>
+        </div>
+
+        <div class="item">
+          <div class="period">Mar 2010 &ndash; Feb 2014</div>
+          <div class="details">
+            <div class="role">B.S. in Mechanical and Aerospace Engineering</div>
+            <div class="institution">Department of Mechanical and Aerospace Engineering, Seoul National University</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      &copy; Yoon Jae Kim. All rights reserved.
+    </footer>
+  </main>
+</body>
+</html>
